@@ -342,7 +342,7 @@ export default function ClientInteractions() {
             const fam = r.querySelector('[name="item_family"]')?.value?.trim() || '';
             const spec = r.querySelector('[name="item_spec"]')?.value?.trim() || '';
             const qty = r.querySelector('[name="item_qty"]')?.value?.trim() || '';
-            return spec || qty ? `${fam}: ${qty || 'TBD'} — ${spec || 'standard spec'}` : '';
+            return fam || spec || qty ? `${fam || 'Custom item'}: ${qty || 'quantity to confirm'} — ${spec || 'specifications to confirm'}` : '';
           })
           .filter(Boolean);
       };
